@@ -2,9 +2,9 @@
 
 # Polski
 
-# Ordo Automation — przewodnik
+# Ordo: przewodnik po Marketing Automation dla Magento Open Source
 
-Ordo Automation to system automatyzacji marketingu wbudowany bezpośrednio w Twój sklep — bez
+Ordo to system automatyzacji marketingu wbudowany bezpośrednio w Twój sklep — bez
 dodatkowej licencji, bez osobnej subskrypcji. Wysyła e-maile, SMS-y i WhatsApp na podstawie tego,
 co klient faktycznie robi w sklepie: porzuca koszyk, przegląda produkt, składa zamówienie, milknie
 na jakiś czas.
@@ -23,6 +23,10 @@ spodziewać — bez żadnego żargonu programistycznego.
 - [Śledzenie i popupy](Tracking-and-Popups) — co klient ogląda i jak to wykorzystać.
 - [Cykle ponownych zakupów](Reorder-Cycles) — przypomnienia "czas zamówić znowu".
 
+Budujesz własny frontend (aplikację mobilną, headless sklep) i potrzebujesz dokumentacji
+technicznej? Zobacz [API Reference](API-Reference) — to jedyna strona w tym poradniku
+przeznaczona dla programistów, nie dla marketingu.
+
 ## Zanim zaczniesz
 
 Prawie każda funkcja ma własny przełącznik w **Sklepy → Konfiguracja → Ordo Automation** — jest
@@ -33,9 +37,9 @@ właśnie ten przełącznik.
 
 # English
 
-# Ordo Automation — guide
+# Ordo: a guide to Marketing Automation for Magento Open Source
 
-Ordo Automation is marketing automation built directly into your store — no extra license, no
+Ordo is marketing automation built directly into your store — no extra license, no
 separate subscription. It sends emails, SMS, and WhatsApp messages based on what a customer
 actually does in your store: abandons a cart, views a product, places an order, goes quiet for a
 while.
@@ -53,6 +57,10 @@ developer jargon.
 - [Order Approval](Order-Approval) — control over large B2B orders.
 - [Tracking & Popups](Tracking-and-Popups) — what customers browse, and how to use it.
 - [Reorder Cycles](Reorder-Cycles) — "time to reorder" reminders.
+
+Building your own frontend (a mobile app, a headless storefront) and need technical
+documentation? See [API Reference](API-Reference) — the one page in this guide meant for
+developers, not marketing.
 
 ## Before you start
 
