@@ -30,11 +30,20 @@ z jednym wysłanym przypomnieniem, jeszcze bez ponownego zakupu.
   który zwykle kupuje, i przechodzisz od razu do ekranu tworzenia zamówienia w jego imieniu
   (przydatne dla obsługi klienta/handlowców przy zamówieniach telefonicznych).
 
+## Przydzielony handlowiec: podpis i cotygodniowy digest
+
+Jeśli klient ma ustawiony przydzielony handlowiec (ręcznie, albo automatycznie przez
+[przydział leadów](RFM-and-Lead-Scoring)), jego automatyczne e-maile (przypomnienia o
+ponownym zakupie, oferty, alerty limitu kredytowego) pokazują podpis tego handlowca — zawsze
+włączone, gdy tylko pole jest ustawione. Opcjonalnie, raz w tygodniu, każdy handlowiec dostaje
+jeden zbiorczy e-mail z listą swoich klientów oznaczonych jako nieaktywni albo z cyklem ponownych
+zakupów w ryzyku — jeden e-mail na handlowca, nie jeden na każdego klienta.
+
 ## Konfiguracja
 
 **Sklepy → Konfiguracja → Ordo Automation → Reorder Reminder**: minimalna liczba zamówień
 potrzebna, żeby system w ogóle rozpoznał wzorzec, oraz ile dni przed przewidywaną datą wysłać
-przypomnienie.
+przypomnienie. Cotygodniowy digest handlowca włączasz osobno w **→ Sales Rep Signature & Digest**.
 
 ---
 
@@ -68,8 +77,17 @@ with one reminder already sent and no reorder yet.
   usually buy, and takes you straight to the order-creation screen on their behalf (handy for
   customer service or sales reps handling phone orders).
 
+## Assigned sales rep: signature and weekly digest
+
+If a customer has an assigned sales rep (set manually, or automatically via
+[lead routing](RFM-and-Lead-Scoring)), their automated emails (reorder reminders, offers,
+credit-limit alerts) show that rep's own signature — always on once the field is set. Optionally,
+once a week, every rep gets a single roundup email listing their own customers tagged inactive or
+with a reorder cycle at risk — one email per rep, not one per customer.
+
 ## Configuration
 
 **Stores → Configuration → Ordo Automation → Reorder Reminder**: the minimum number of orders
 needed before the system will recognize a pattern at all, and how many days before the predicted
-date to send the reminder.
+date to send the reminder. The weekly rep digest is a separate toggle under **→ Sales Rep
+Signature & Digest**.

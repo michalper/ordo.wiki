@@ -18,6 +18,8 @@ włączać/wyłączać/usuwać, a przyciskiem u góry — zaimportować gotową 
 ## Co może wyzwolić kampanię
 
 - Klient złożył zamówienie
+- Zamówienie klienta zostało odwołane (w adminie, przez REST/SOAP, albo odrzucenie zamówienia
+  czekającego na akceptację)
 - Klient się zarejestrował
 - Klientowi dodano tag (ręcznie albo automatycznie przez inną funkcję)
 - Klient porzucił koszyk
@@ -29,6 +31,9 @@ włączać/wyłączać/usuwać, a przyciskiem u góry — zaimportować gotową 
 - Konkretna data/godzina, albo harmonogram cykliczny (np. co poniedziałek)
 - Sygnał z zewnętrznego systemu (ERP/CRM), jeśli macie taką integrację
 - Cena obserwowanego produktu spadła, albo produkt wrócił na stan
+- Minęła ustalona liczba dni od zamówienia — czas poprosić o recenzję
+- Osoba polecona przez klienta złożyła swoje pierwsze zamówienie (trigger trafia do
+  polecającego, nie do nowego klienta) — zobacz [Program poleceń](Referral-Program)
 
 Jedna kampania może mieć kilka wyzwalaczy naraz — każdy z nich prowadzi do tego samego zestawu
 warunków i akcji.
@@ -62,9 +67,10 @@ tag VIP ORAZ (wynik ≥ 999 LUB wydał ≥ 1000 zł)").
 
 Dodaj tag, wyślij e-mail (opcjonalnie o najlepszej porze dla danego klienta — patrz niżej),
 wygeneruj kupon, pokaż popup na stronie, dodaj punkty lojalnościowe, dodaj rekomendacje
-produktowe, wstaw dynamiczną treść do maila, wyślij SMS, wyślij trwałe powiadomienie na stronie,
-wyślij ankietę NPS, wyślij WhatsApp, wyślij powiadomienie push, podziel ruch na dwa warianty (test
-A/B), albo wywołaj zewnętrzny system przez webhook.
+produktowe, wstaw dynamiczną treść do maila, wygeneruj treść lokalnym modelem AI (Ollama —
+żadne dane klienta nie wychodzą poza Twój sklep), wyślij SMS, wyślij trwałe powiadomienie na
+stronie, wyślij ankietę NPS, wyślij WhatsApp, wyślij powiadomienie push, podziel ruch na dwa
+warianty (test A/B), albo wywołaj zewnętrzny system przez webhook.
 
 ### Wysyłka o najlepszej porze dla klienta
 
@@ -100,6 +106,8 @@ disable/delete them, and the button at the top lets you import a ready-made camp
 ## What can trigger a campaign
 
 - Customer placed an order
+- Customer's order was canceled (from the admin, via REST/SOAP, or by rejecting an order that was
+  waiting for approval)
 - Customer registered
 - Customer got a tag (added manually, or automatically by another feature)
 - Customer abandoned a cart
@@ -111,6 +119,9 @@ disable/delete them, and the button at the top lets you import a ready-made camp
 - A specific date/time, or a recurring schedule (e.g. every Monday)
 - A signal from an external system (ERP/CRM), if you have that integration set up
 - A watched product's price dropped, or it came back in stock
+- A set number of days have passed since an order — time to ask for a review
+- Someone the customer referred placed their first order (the trigger targets the referrer, not
+  the new customer) — see [Referral Program](Referral-Program)
 
 One campaign can have several triggers at once — every one of them leads into the same shared
 conditions and actions.
@@ -144,8 +155,9 @@ OR spent ≥ $1000)").
 
 Add a tag, send an email (optionally at the best time for that specific customer — see below),
 generate a coupon, show a popup on the site, add loyalty points, add product recommendations,
-insert dynamic content into an email, send an SMS, send a persistent on-site notification, send an
-NPS survey, send a WhatsApp message, send a push notification, split traffic into two variants
+insert dynamic content into an email, generate content with a local AI model (Ollama — no
+customer data ever leaves your store), send an SMS, send a persistent on-site notification, send
+an NPS survey, send a WhatsApp message, send a push notification, split traffic into two variants
 (A/B test), or call an external system via a webhook.
 
 ### Sending at the customer's best time

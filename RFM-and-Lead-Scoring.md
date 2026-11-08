@@ -35,6 +35,14 @@ punktów przyznać przy dopasowaniu. Punkty mogą być też ujemne, jeśli chces
 Konfiguracja progu, oraz progów dla poziomów lojalności (Silver/Gold), znajduje się w **Sklepy →
 Konfiguracja → Ordo Automation → Lead Scoring**.
 
+## Przydział leadów do handlowców (Lead Routing)
+
+Gdy nowy lead się kwalifikuje — zarejestruje się, albo jego wynik punktowy przekroczy próg —
+moduł może automatycznie przypisać go do handlowca, round-robin, z puli zdefiniowanej w regule
+przydziału (atrybut klienta, operator, wartość — ta sama logika co w regułach punktacji wyżej).
+To przypisanie jest jednorazowe: jeśli klient już ma przypisanego handlowca (automatycznie
+wcześniej, albo ręcznie przez admina), kolejne kwalifikujące zdarzenie nigdy go nie nadpisze.
+
 ---
 
 # English
@@ -71,3 +79,11 @@ many points to award on a match. Points can also be negative if you want to subt
 
 The threshold, along with the thresholds for loyalty tiers (Silver/Gold), lives under **Stores →
 Configuration → Ordo Automation → Lead Scoring**.
+
+## Routing leads to a sales rep (Lead Routing)
+
+When a new lead qualifies — they register, or their score crosses the threshold — the module can
+automatically assign them to a sales rep, round-robin, from the pool defined in a routing rule
+(customer attribute, operator, value — the same logic as the scoring rules above). This
+assignment is one-time: if a customer already has an assigned rep (either from an earlier
+automatic assignment or a manual admin edit), a later qualifying event never overwrites it.
