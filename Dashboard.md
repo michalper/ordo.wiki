@@ -22,7 +22,10 @@ Pogrupowane tak, żeby pasowały do tego, co faktycznie robisz jako marketer, a 
 technicznej:
 
 - **Kampanie i automatyzacja** — budowanie kampanii, harmonogramy wysyłek, oferty gratisów.
-- **Odbiorcy i targetowanie** — segmenty klientów, raport RFM, reguły punktacji.
+- **Odbiorcy i targetowanie** — segmenty klientów (i ich pokrycie), Customer 360 (wszystko o
+  jednym kliencie), reguły punktacji i przydziału leadów, oraz raporty: RFM, wydajność produktów,
+  analityka przychodów (z atrybucją kuponu do kampanii), porównanie kampanii, retencja kohortowa
+  (opcjonalnie zwężona do jednej kampanii pozyskującej) i lejek zakupowy/drop-off.
 - **Kanały i treść** — bloki treści do maili, szablony WhatsApp, testowa wysyłka przed
   uruchomieniem kampanii na żywo.
 - **Zgodność i ustawienia** — RODO/zgody klientów, ogólna konfiguracja.
@@ -55,7 +58,10 @@ since it tells you whether sends are actually going out.
 Grouped the way you'd actually think about your work as a marketer, not by technical structure:
 
 - **Campaigns & Automation** — building campaigns, scheduling sends, gift offers.
-- **Audience & Targeting** — customer segments, the RFM report, scoring rules.
+- **Audience & Targeting** — customer segments (and their overlap), Customer 360 (everything
+  about one customer), scoring and lead-routing rules, and the reports: RFM, product performance,
+  revenue analytics (with coupon-to-campaign attribution), campaign comparison, cohort retention
+  (optionally narrowed to one acquisition campaign), and the purchase funnel/drop-off report.
 - **Channels & Content** — email content blocks, WhatsApp templates, a test-send tool before you
   go live with a campaign.
 - **Compliance & Settings** — customer GDPR/consent, general configuration.

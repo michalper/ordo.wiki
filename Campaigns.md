@@ -22,6 +22,8 @@ włączać/wyłączać/usuwać, a przyciskiem u góry — zaimportować gotową 
 - Klientowi dodano tag (ręcznie albo automatycznie przez inną funkcję)
 - Klient porzucił koszyk
 - Klient przeglądał produkt, ale nic nie kupił
+- Klient nic nie zamówił od N dni (sam ustalasz próg dla każdej takiej kampanii — możesz mieć
+  kilka różnych kampanii win-back dla różnych okresów nieaktywności)
 - Anonimowy odwiedzający dostał tag (np. na podstawie zachowania na stronie)
 - Wynik punktowy klienta przekroczył próg
 - Konkretna data/godzina, albo harmonogram cykliczny (np. co poniedziałek)
@@ -102,6 +104,8 @@ disable/delete them, and the button at the top lets you import a ready-made camp
 - Customer got a tag (added manually, or automatically by another feature)
 - Customer abandoned a cart
 - Customer browsed a product but never ordered
+- Customer hasn't ordered in N days (you set the threshold per campaign — so you can run several
+  different win-back campaigns for different inactivity windows)
 - An anonymous visitor got a tag (e.g. based on on-site behavior)
 - A customer's score crossed a threshold
 - A specific date/time, or a recurring schedule (e.g. every Monday)
