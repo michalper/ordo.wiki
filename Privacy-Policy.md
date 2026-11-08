@@ -1,3 +1,107 @@
+[Polski](#polski) | [English](#english)
+
+# Polski
+
+# Ordo — Polityka prywatności
+
+*Ostatnia aktualizacja: 2026-10-22*
+
+Ta strona opisuje, jak **Ordo** (`Ordo_Automation`, rozwijane przez Michała Pera) przetwarza dane
+osobowe po zainstalowaniu we własnym sklepie Magento Open Source / Adobe Commerce sprzedawcy.
+
+## Kto jest administratorem danych
+
+**Sprzedawca instalujący Ordo jest administratorem danych** klientów i odwiedzających swojego
+sklepu — Ordo działa w całości wewnątrz własnej instalacji Magento i bazy danych sprzedawcy; żadne
+dane klientów nie są wysyłane do Michała Pera ani hostowane na jakiejkolwiek infrastrukturze, którą
+Michał Per obsługuje. Jeśli jesteś sprzedawcą korzystającym z Ordo, odpowiadasz za własną politykę
+prywatności wobec swoich klientów oraz za skonfigurowanie ustawień zgód Ordo (patrz niżej) zgodnie
+z własnymi obowiązkami prawnymi (np. RODO, jeśli obsługujesz klientów z UE).
+
+Ten dokument opisuje, co robi z danymi sam kod Ordo i do jakich usług zewnętrznych może wysyłać dane
+**gdy sprzedawca włączy konkretną funkcję** — nie jest zamiennikiem własnej, skierowanej do klientów
+polityki prywatności sprzedawcy.
+
+## Jakie dane przetwarza Ordo
+
+W zależności od tego, które funkcje sprzedawca włączył (każda funkcja Ordo ma własny przełącznik
+w **Stores → Configuration → Ordo Automation**, domyślnie wyłączony), Ordo może przechowywać:
+
+- Identyfikatory klientów (`customer_id`) oraz historię zamówień/zakupów już obecną w Magento,
+  używane do wyliczania segmentów, wyników (RFM/CLV/lead score) oraz wyzwalania kampanii.
+- Adres e-mail, numer telefonu (do SMS/WhatsApp) oraz tokeny subskrypcji powiadomień push, żeby
+  dostarczyć wiadomości wysyłane przez akcję kampanii.
+- Zachowanie na stronie (odsłony stron/produktów/kategorii, aktywność koszyka/listy życzeń) przez
+  własny, pierwszostronny skrypt śledzący, powiązane z anonimowym identyfikatorem odwiedzającego,
+  dopóki/jeśli odwiedzający się nie zaloguje (wtedy przypisywane do jego `customer_id`).
+- Historię dostarczenia/zaangażowania wiadomości (wysłane/dostarczone/otwarte/kliknięte, opt-outy)
+  dla kanałów powyżej.
+- Odpowiedzi na ankiety, dane lojalnościowe/polecające i inne pierwszostronne dane o zaangażowaniu,
+  które zbierają kampanie sprzedawcy.
+
+Ordo **nie** zbiera danych z przepływu checkout/płatności sklepu poza tym, co już zawiera własny
+rekord zamówienia Magento, i w ogóle nie przetwarza danych karty płatniczej.
+
+## Zewnętrzni podprocesorzy
+
+Te usługi są kontaktowane tylko wtedy, gdy sprzedawca skonfigurował i włączył odpowiadającą im
+funkcję; każda wymaga własnych danych uwierzytelniających, które kontroluje wyłącznie sprzedawca:
+
+| Usługa | Do czego służy | Jakie dane są wysyłane |
+|---|---|---|
+| [Twilio](https://www.twilio.com/legal/privacy) | Dostarczanie SMS | Numer telefonu, treść wiadomości |
+| [Meta (WhatsApp Cloud API)](https://www.whatsapp.com/legal/business-data-processing-terms) | Dostarczanie WhatsApp | Numer telefonu, treść zatwierdzonego szablonu |
+| Własny dostawca SMTP/transakcyjnego e-maila sprzedawcy (np. SendGrid, jeśli skonfigurowany) | Dostarczanie e-maili | Adres e-mail, treść wiadomości |
+| Google Ads / Meta Ads (Customer Match / Custom Audiences) | Synchronizacja grup odbiorców reklamowych | Tylko **zahaszowany** SHA-256 adres e-mail — nigdy wysyłany w czystym tekście |
+
+Sprzedawca może określić, przez który z tych kanałów dany klient może być kontaktowany, w podziale
+per kanał — patrz Zgody niżej.
+
+## Zgody
+
+Ordo śledzi zgody per kanał (e-mail, SMS, push, WhatsApp oraz osobny kanał "reklamowy" dla
+synchronizacji grup odbiorców powyżej) poprzez `Model\ConsentManager`. Kanał bez wyraźnego zapisu
+zgody domyślnie jest traktowany jako zgoda na użycie transakcyjne/marketingowe, zgodnie z domyślnymi
+ustawieniami komunikacji z klientem samego Magento — sprzedawcy działający w reżimach opt-in
+(np. RODO dla marketingowych SMS/WhatsApp) są odpowiedzialni za skonfigurowanie i zebranie takiej
+zgody przez własny interfejs sklepu, przed poleganiem na Ordo w zakresie wysyłek tymi kanałami.
+
+## Prawa osób, których dane dotyczą (eksport i usunięcie)
+
+Ordo zawiera wbudowane narzędzia administracyjne do obsługi żądań dostępu i usunięcia danych,
+obejmujące każdą tabelę powiązaną z `customer_id` (stan i historia zgód, tagi, wyniki, powiadomienia,
+odpowiedzi na ankiety, log wiadomości, subskrypcje push, cykle ponownych zakupów, oferty, logi
+alertów, atrybucja kampanii, dane poleceń/lojalności oraz wszelka historia przeglądania odwiedzającego
+już powiązana z tym klientem):
+
+- **Eksport**: Stores → *Ordo Automation → GDPR* → wyszukaj po e-mailu → *Export*.
+- **Usunięcie**: ten sam ekran → *Erase* — trwałe usunięcie każdego z tych wierszy dla danego
+  klienta, nie anonimizacja w miejscu, ponieważ żadne z tych danych nie ma sensu bez klienta, do
+  którego należą.
+
+Sprzedawca obsługujący żądanie osoby, której dane dotyczą, powinien użyć tego narzędzia bezpośrednio,
+a nie jedynie usunąć rekord klienta — usunięcie klienta w samym Magento nie dotyka tabel Ordo.
+
+## Przechowywanie danych
+
+- Krótkotrwałe dane operacyjne (zdarzenia śledzenia na stronie używane do wyliczania tagów,
+  dostarczone powiadomienia/popupy) są automatycznie usuwane przez dedykowane zadanie cron, gdy nie
+  są już potrzebne do swojego celu.
+- Logi wiadomości/zaangażowania, wyniki i historia kampanii są przechowywane, dopóki własna polityka
+  retencji danych sprzedawcy nie mówi inaczej, albo dopóki nie zostanie zrealizowane żądanie usunięcia
+  jak powyżej.
+
+## Kontakt
+
+Pytania dotyczące tej polityki, albo samego kodu Ordo (nie dotyczące konkretnego użycia przez
+danego sprzedawcę — w takiej sprawie skontaktuj się bezpośrednio z tym sklepem): otwórz issue na
+[github.com/michalper/ordo/issues](https://github.com/michalper/ordo/issues), albo napisz na
+michal.per@outlook.com.
+
+---
+
+# English
+
 # Ordo — Privacy Policy
 
 *Last updated: 2026-10-22*
