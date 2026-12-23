@@ -13,7 +13,8 @@ mu e-mail z przypomnieniem po godzinie (Z).
 ![Siatka kampanii](images/campaigns-grid.png)
 
 Widzisz tu wszystkie swoje kampanie, czy są włączone, i jakie mają wyzwalacze. Możesz je masowo
-włączać/wyłączać/usuwać, a przyciskiem u góry — zaimportować gotową kampanię.
+włączać/wyłączać/usuwać, a przyciskiem u góry — zaimportować gotową kampanię. Filtr "Triggers"
+pozwala wybrać wyzwalacz z listy.
 
 ## Co może wyzwolić kampanię
 
@@ -28,6 +29,9 @@ włączać/wyłączać/usuwać, a przyciskiem u góry — zaimportować gotową 
   kilka różnych kampanii win-back dla różnych okresów nieaktywności)
 - Anonimowy odwiedzający dostał tag (np. na podstawie zachowania na stronie)
 - Wynik punktowy klienta przekroczył próg
+- Klient wszedł do segmentu albo z niego wypadł. Zmianę widać przy liczeniu segmentu, mniej więcej
+  raz na godzinę. Pierwsze liczenie po utworzeniu lub edycji segmentu niczego nie uruchamia, więc
+  nowy segment nie wyśle od razu wiadomości do wszystkich — zobacz [Segmenty](Segments)
 - Konkretna data/godzina, albo harmonogram cykliczny (np. co poniedziałek)
 - Sygnał z zewnętrznego systemu (ERP/CRM), jeśli macie taką integrację
 - Cena obserwowanego produktu spadła, albo produkt wrócił na stan
@@ -45,7 +49,11 @@ palety po lewej i łączysz liniami. Zasada jest prosta: **każdy wyzwalacz musi
 jakiejś akcji** — jeśli zostawisz coś niepodłączone, kanwa podświetli to na czerwono i nie pozwoli
 zapisać, dopóki nie poprawisz.
 
-![Kanwa Flow — kampania "[Demo] Cart Abandonment Recovery" z węzłem triggera "Cart Abandoned" połączonym z akcją "Send Email"](images/flow-canvas.png)
+![Kanwa Flow — kampania "Gift for big orders": wyzwalacz "Order Placed", dwa warunki i akcja "Send Email"](images/flow-canvas.png)
+
+Wyzwalacz, warunek albo akcję wybierasz z menu podzielonego na grupy, z wyszukiwarką:
+
+![Menu wyboru wyzwalacza](images/flow-trigger-menu.png)
 
 Kilka przydatnych funkcji kanwy:
 - **Cofnij/ponów** (Ctrl+Z / Ctrl+Shift+Z) — jeśli coś przypadkiem przesuniesz albo usuniesz.
@@ -59,7 +67,8 @@ Kilka przydatnych funkcji kanwy:
 Np.: klient ma konkretny tag, suma jego zamówień przekracza kwotę, jego wynik punktowy jest
 wystarczająco wysoki, minęło (albo nie minęło) tyle dni od ostatniego zamówienia, klient jest
 w top N% pod względem wydatków/częstotliwości zamówień, klient należy (albo nie należy) do danego
-segmentu, klient kupił konkretny produkt/kategorię. Warunki można łączyć: "wszystkie muszą być
+segmentu, klient kupił konkretny produkt/kategorię. Warunek "Is in a counted segment" korzysta z listy
+z ostatniego liczenia segmentu, zamiast sprawdzać wszystkie jego warunki od nowa. Warunki można łączyć: "wszystkie muszą być
 spełnione" (AND) albo "wystarczy jeden" (OR) — a nawet zagnieżdżać grupy jedno w drugim (np. "ma
 tag VIP ORAZ (wynik ≥ 999 LUB wydał ≥ 1000 zł)").
 
@@ -101,7 +110,8 @@ reminder email an hour later (Z).
 ![Campaigns grid](images/campaigns-grid.png)
 
 You'll see every campaign here, whether it's enabled, and its trigger(s). You can bulk enable/
-disable/delete them, and the button at the top lets you import a ready-made campaign.
+disable/delete them, and the button at the top lets you import a ready-made campaign. The "Triggers"
+filter is a list to choose from.
 
 ## What can trigger a campaign
 
@@ -116,6 +126,9 @@ disable/delete them, and the button at the top lets you import a ready-made camp
   different win-back campaigns for different inactivity windows)
 - An anonymous visitor got a tag (e.g. based on on-site behavior)
 - A customer's score crossed a threshold
+- Customer joined a segment or left it. Changes are noticed when the segment is counted, about once
+  an hour. The first count after a segment is created or edited starts nothing, so a new segment
+  doesn't message everybody in it at once — see [Segments](Segments)
 - A specific date/time, or a recurring schedule (e.g. every Monday)
 - A signal from an external system (ERP/CRM), if you have that integration set up
 - A watched product's price dropped, or it came back in stock
@@ -133,7 +146,11 @@ the palette on the left and connect with lines. The rule is simple: **every trig
 the way to an action** — if you leave something disconnected, the canvas highlights it in red and
 won't let you save until you fix it.
 
-![Flow canvas — the "[Demo] Cart Abandonment Recovery" campaign with a "Cart Abandoned" trigger node connected to a "Send Email" action node](images/flow-canvas.png)
+![Flow canvas — the "Gift for big orders" campaign: an "Order Placed" trigger, two conditions and a "Send Email" action](images/flow-canvas.png)
+
+You pick a trigger, condition or action from a grouped menu with a search box:
+
+![Menu for choosing a trigger](images/flow-trigger-menu.png)
 
 A few useful canvas features:
 - **Undo/redo** (Ctrl+Z / Ctrl+Shift+Z) — if you accidentally move or delete something.
@@ -147,7 +164,8 @@ A few useful canvas features:
 For example: the customer has a specific tag, their total order value exceeds an amount, their
 score is high enough, a number of days has (or hasn't) passed since their last order, they're in
 the top N% by spend/order frequency, they're in (or not in) a given segment, or they've bought a
-specific product/category. Conditions can be combined: "all must match" (AND) or "any one is
+specific product/category. "Is in a counted segment" uses the list from the last count of the segment
+instead of checking all of its conditions again. Conditions can be combined: "all must match" (AND) or "any one is
 enough" (OR) — and you can even nest groups inside each other (e.g. "has tag VIP AND (score ≥ 999
 OR spent ≥ $1000)").
 
