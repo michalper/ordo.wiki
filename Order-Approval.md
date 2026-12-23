@@ -38,9 +38,9 @@ adres na linię — pierwszy dostaje przypomnienia, potem sprawa idzie do kolejn
 
 ## Powiązana funkcja: limit kredytowy
 
-Podobny mechanizm B2B, ale surowszy: gdy klient osiągnie 100% swojego limitu kredytowego, **nowe
-zamówienie jest całkowicie blokowane** przy kasie (nie czeka na akceptację — po prostu nie da się
-go złożyć), dopóki limit się nie zwolni albo administrator go nie podniesie. Dodatkowo, zanim do
+Podobny mechanizm B2B, ale surowszy: gdy zamówienie przekroczyłoby limit kredytowy klienta, jest
+**całkowicie blokowane** przy kasie (nie czeka na akceptację — po prostu nie da się
+go złożyć; zamówienie równe limitowi przechodzi), dopóki limit się nie zwolni albo administrator go nie podniesie. Dodatkowo, zanim do
 tego dojdzie, klient (i opcjonalnie handlowiec) dostaje ostrzegawczy e-mail przy zbliżaniu się do
 progu — konfigurowalny w **Sklepy → Konfiguracja → Ordo Automation → Credit Limit Alert**.
 
@@ -84,8 +84,9 @@ address per line — the first gets reminders, then it moves to the next).
 
 ## Related feature: credit limit
 
-A similar B2B mechanism, but stricter: once a customer reaches 100% of their credit limit, **a new
-order is blocked outright at checkout** (it doesn't wait for approval — it simply can't be placed)
+A similar B2B mechanism, but stricter: an order that would go over the customer's credit limit **is
+blocked outright at checkout** (it doesn't wait for approval — it simply can't be placed; one
+that uses up the limit exactly goes through)
 until the limit frees up or an admin raises it. Before that happens, the customer (and optionally
 their sales rep) gets a warning email as they approach the threshold — configurable under **Stores
 → Configuration → Ordo Automation → Credit Limit Alert**.

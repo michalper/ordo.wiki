@@ -19,8 +19,8 @@ W formularzu oferty ustawiasz:
 
 ![Edycja oferty gratisu — poziomy kaskadowe](images/free-gift-offer-edit.png)
 
-Przykład z rzeczywistej oferty demo: poziom 1 przy 100 zł daje 1 gratis, poziom 2 przy 200 zł daje
-kolejny (czyli w sumie 2 gratisy przy koszyku za 200 zł+).
+Przykład ze zrzutu: koszyk od 50 daje 1 gratis, od 100 dolicza 2 kolejne (razem 3), a od 200 jeszcze
+3 (razem 6). Formularz sam pokazuje pod każdym progiem, ile gratisów wychodzi w sumie.
 
 Jeśli klient usunie coś z koszyka i spadnie poniżej progu, gratis, do którego już się nie
 kwalifikuje, jest automatycznie usuwany — nie trzeba pilnować tego ręcznie.
@@ -48,8 +48,8 @@ In the offer form you set:
 
 ![Free gift offer edit — cascading tiers](images/free-gift-offer-edit.png)
 
-Example from a real demo offer: tier 1 at $100 grants 1 gift, tier 2 at $200 grants another (so 2
-gifts total once the cart reaches $200+).
+Example from the screenshot: a cart from $50 gets 1 gift, from $100 another 2 (3 in total), and from
+$200 another 3 (6 in total). The form shows the total under each tier.
 
 If a customer removes something and the cart drops back below a threshold, a gift they no longer
 qualify for is automatically removed — nothing to police manually.

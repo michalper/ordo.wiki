@@ -10,6 +10,7 @@ RFM to trzy wymiary, po których ranking klientów: **R**ecency (jak niedawno ku
 (jak często kupuje) i **M**onetary (ile wydaje). Każdy klient dostaje ranking 1-5 w każdym z tych
 trzech wymiarów, porównując go z resztą Twoich klientów — 5 zawsze oznacza "najlepszy". Klient
 5/5/5 kupił niedawno, kupuje często i wydaje najwięcej — to Twój najcenniejszy odbiorca.
+Zwrócone pieniądze nie liczą się jako wydane.
 
 ![Raport RFM](images/rfm-report.png)
 
@@ -54,7 +55,8 @@ wcześniej, albo ręcznie przez admina), kolejne kwalifikujące zdarzenie nigdy 
 RFM ranks customers along three dimensions: **R**ecency (how recently they ordered), **F**requency
 (how often they order), and **M**onetary (how much they spend). Every customer gets a 1-5 rank in
 each dimension, relative to the rest of your customers — 5 always means "best." A 5/5/5 customer
-ordered recently, orders often, and spends the most — your most valuable customer.
+ordered recently, orders often, and spends the most — your most valuable customer. Refunded money
+doesn't count as spent.
 
 ![RFM Report](images/rfm-report.png)
 
