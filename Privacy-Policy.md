@@ -84,8 +84,8 @@ już powiązana z tym klientem):
   klienta, nie anonimizacja w miejscu, ponieważ żadne z tych danych nie ma sensu bez klienta, do
   którego należą.
 
-Sprzedawca obsługujący żądanie osoby, której dane dotyczą, powinien użyć tego narzędzia bezpośrednio,
-a nie jedynie usunąć rekord klienta — usunięcie klienta w samym Magento nie dotyka tabel Ordo.
+Usunięcie klienta w samym Magento także usuwa dane, które Ordo o nim przechowywało. Dzieje się to w tle,
+zwykle w ciągu godziny. Dotyczy to klientów usuniętych po aktualizacji do wersji 1.26.0.
 
 ## Przechowywanie danych
 
@@ -189,8 +189,8 @@ customer):
   customer, not an anonymize-in-place, since none of the data is meaningful without the customer
   it belongs to.
 
-A merchant handling a data subject request should use this tooling directly rather than deleting
-the customer record alone, since Magento's own customer deletion does not touch Ordo's tables.
+Deleting a customer in Magento itself also deletes the data Ordo kept about them. It happens in the
+background, usually within an hour. This applies to customers deleted after the upgrade to 1.26.0.
 
 ## Data retention
 

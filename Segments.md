@@ -42,11 +42,19 @@ dalej filtrować, wyeksportować albo użyć na niej akcji Magento. Tę samą li
 ## Akcje zbiorcze
 
 Na stronie edycji segmentu, poniżej warunków, możesz od razu wykonać coś na wszystkich obecnych
-członkach segmentu — dodać lub usunąć tag, dodać punkty, przyznać punkty lojalnościowe
-albo przypisać handlowca — bez konieczności tworzenia osobnej kampanii. Przed
-wykonaniem zobaczysz, ilu klientów to dotyczy, i musisz to potwierdzić.
+członkach segmentu — dodać lub usunąć tag, dodać punkty, przyznać punkty lojalnościowe,
+przypisać handlowca albo zmienić grupę klientów — bez konieczności tworzenia osobnej kampanii.
+Ordo prosi o potwierdzenie i podaje liczbę klientów, jeśli segment był już policzony.
+
+Zmiana grupy wpływa na ceny i podatki klienta, dlatego widzą ją tylko administratorzy, którzy mogą
+zarządzać klientami. Wykonuje się w tle: około 13 minut na 10 000 klientów.
 
 ![Akcje zbiorcze w segmencie](images/segment-bulk-actions.png)
+
+## Usuwanie segmentu
+
+Segmentu, z którego korzysta kampania, inny segment, grupa reklamowa albo reguła koszyka, nie da się
+usunąć przez pomyłkę. Ordo pokaże, gdzie jest używany.
 
 ## Nakładanie się segmentów
 
@@ -109,10 +117,19 @@ Customers** opens the same list.
 ## Bulk actions
 
 On the segment edit page, below the conditions, you can act on every current member right away:
-add or remove a tag, add score points, give loyalty points or assign a sales rep — no need to build a separate campaign just for that.
-Before it runs, you see how many customers it affects and confirm it.
+add or remove a tag, add score points, give loyalty points, assign a sales rep or change the customer
+group — no need to build a separate campaign just for that. Ordo asks you to confirm and tells you the
+number of customers if the segment has been counted.
+
+The customer group decides about prices and taxes, so only admins who may manage customers see that action.
+It runs in the background: about 13 minutes for 10,000 customers.
 
 ![Bulk actions in a segment](images/segment-bulk-actions.png)
+
+## Deleting a segment
+
+A segment used by a campaign, another segment, an ad audience or a cart price rule can't be deleted by
+accident. Ordo lists where it is used.
 
 ## Segment overlap
 

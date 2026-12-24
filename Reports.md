@@ -27,6 +27,13 @@ miesiącach. Miesiąc 0 to zawsze 100%. Raport liczy się w nocy, więc zaraz po
 
 ![Powroty klientów](images/report-cohort.png)
 
+## Produkty (Product Performance)
+
+Ile razy obejrzano każdy produkt i ile sztuk kupiono. "Abandon Rate" pokazuje, jaka część obejrzeń z
+ostatnich 7 dni nie skończyła się zakupem.
+
+![Raport produktów](images/report-products.png)
+
 ## Punkty lojalnościowe (Loyalty Points)
 
 Punkty przyznane, wykorzystane i wygasłe w każdym miesiącu. "Outstanding Liability" w ostatnim miesiącu to
@@ -62,6 +69,13 @@ Customers grouped by the month of their first order, and what share of them orde
 Month 0 is always 100%. The report is calculated at night, so it is empty right after installation.
 
 ![Cohort retention](images/report-cohort.png)
+
+## Product Performance
+
+How often each product was viewed and how many units were bought. "Abandon Rate" is the share of views in the
+last 7 days that did not end in a purchase.
+
+![Product report](images/report-products.png)
 
 ## Loyalty Points
 

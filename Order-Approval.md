@@ -30,6 +30,9 @@ np. zgubiono link albo trzeba sprawdzić historię decyzji.
 Kolumny: numer zamówienia, kto został powiadomiony, status, ile przypomnień wysłano, kiedy
 utworzono i kiedy podjęto decyzję.
 
+Status "No Longer Waiting" oznacza, że zamówienie anulowano albo obsłużono w panelu Magento, więc nie ma
+już czego zatwierdzać.
+
 ## Konfiguracja
 
 **Sklepy → Konfiguracja → Ordo Automation → Order Approval Workflow**: włącz/wyłącz, po ilu dniach
@@ -43,6 +46,9 @@ Podobny mechanizm B2B, ale surowszy: gdy zamówienie przekroczyłoby limit kredy
 go złożyć; zamówienie równe limitowi przechodzi), dopóki limit się nie zwolni albo administrator go nie podniesie. Dodatkowo, zanim do
 tego dojdzie, klient (i opcjonalnie handlowiec) dostaje ostrzegawczy e-mail przy zbliżaniu się do
 progu — konfigurowalny w **Sklepy → Konfiguracja → Ordo Automation → Credit Limit Alert**.
+
+W tym samym miejscu wybierasz metody płatności, które korzystają z limitu, na przykład tylko przelew.
+Zamówienia opłacone inaczej nie zużywają wtedy limitu i nie są blokowane. Bez wyboru liczą się wszystkie.
 
 ---
 
@@ -76,6 +82,9 @@ if a link got lost or you need to check the decision history.
 Columns: order number, who was notified, status, how many reminders were sent, when it was
 created, and when it was decided.
 
+"No Longer Waiting" means the order was canceled or handled in the Magento admin, so there is nothing left
+to approve.
+
 ## Configuration
 
 **Stores → Configuration → Ordo Automation → Order Approval Workflow**: enable/disable, how many
@@ -90,3 +99,6 @@ that uses up the limit exactly goes through)
 until the limit frees up or an admin raises it. Before that happens, the customer (and optionally
 their sales rep) gets a warning email as they approach the threshold — configurable under **Stores
 → Configuration → Ordo Automation → Credit Limit Alert**.
+
+In the same place you choose which payment methods use the limit, for example only bank transfer. Orders paid
+another way then don't use it up and aren't blocked. With nothing selected, all methods count.
