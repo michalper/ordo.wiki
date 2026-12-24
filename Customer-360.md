@@ -14,7 +14,8 @@ silnik kampanii przy każdym uruchomieniu warunku/wyzwalacza.
 ## Jak z tego skorzystać
 
 1. Otwórz **Ordo Automation → Customer 360** (albo z Dashboardu — kafelek "Customer 360").
-2. Wpisz e-mail klienta i kliknij Szukaj.
+2. Wpisz e-mail klienta i kliknij Szukaj. Gdy ten sam e-mail ma konta w kilku witrynach sklepu,
+   wybierz, które otworzyć. Tak samo działa ekran GDPR / Consent.
 3. Widzisz jedną stronę z: lead score, poziomem lojalności, wynikiem NPS, statusem RFM (recency /
    frequency / monetary), liczbą i wartością zamówień, tagami klienta oraz listą segmentów, do
    których klient aktualnie się kwalifikuje.
@@ -46,7 +47,8 @@ every time it evaluates a condition/trigger.
 ## How to use it
 
 1. Open **Ordo Automation → Customer 360** (or from the Dashboard's "Customer 360" tile).
-2. Enter the customer's email and click Search.
+2. Enter the customer's email and click Search. When the same email has accounts on several
+   websites of the shop, choose which one to open. The GDPR / Consent screen works the same way.
 3. You get one page with: lead score, loyalty tier, NPS score, RFM standing (recency/frequency/
    monetary), order count and lifetime spend, the customer's tags, and every segment they
    currently qualify for.

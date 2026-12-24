@@ -10,7 +10,8 @@ odbiorczej, i skąd biorą się liczby otwarć i kliknięć.
 ## Newsletter jako zgoda
 
 Klient, który zapisze się do newslettera Magento, zgadza się też na promocyjne e-maile z Ordo.
-Gdy się wypisze, te e-maile przestają przychodzić.
+Gdy się wypisze, te e-maile przestają przychodzić. Tak samo jest z gośćmi, którzy kupują bez konta,
+jeśli włączysz [kampanie dla ich zamówień](Campaigns).
 
 Klienci zapisani wcześniej nie są dopisywani sami. Zrobisz to jednym przyciskiem: **Ordo
 Automation → GDPR / Consent**, karta **Newsletter subscribers**. Kto wcześniej zrezygnował z
@@ -73,7 +74,8 @@ inbox, and where the open and click numbers come from.
 ## Newsletter as consent
 
 A customer who joins Magento's newsletter also agrees to promotional emails from Ordo. When they
-leave it, these emails stop.
+leave it, these emails stop. The same goes for guests who
+buy without an account, if you turn on [campaigns for their orders](Campaigns).
 
 Customers who joined earlier are not added automatically. You can do it with one button: **Ordo
 Automation → GDPR / Consent**, the **Newsletter subscribers** card. Anyone who opted out before

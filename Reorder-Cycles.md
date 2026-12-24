@@ -43,7 +43,8 @@ zakupów w ryzyku — jeden e-mail na handlowca, nie jeden na każdego klienta.
 
 **Sklepy → Konfiguracja → Ordo Automation → Reorder Reminder**: minimalna liczba zamówień
 potrzebna, żeby system w ogóle rozpoznał wzorzec, oraz ile dni przed przewidywaną datą wysłać
-przypomnienie. Cotygodniowy digest handlowca włączasz osobno w **→ Sales Rep Signature & Digest**.
+przypomnienie. **Skip orders that became due more than N days ago** pomija produkty, których klient
+przestał kupować dawno temu (domyślnie 30 dni, 0 = bez limitu). Cotygodniowy digest handlowca włączasz osobno w **→ Sales Rep Signature & Digest**.
 
 ---
 
@@ -89,5 +90,6 @@ with a reorder cycle at risk — one email per rep, not one per customer.
 
 **Stores → Configuration → Ordo Automation → Reorder Reminder**: the minimum number of orders
 needed before the system will recognize a pattern at all, and how many days before the predicted
-date to send the reminder. The weekly rep digest is a separate toggle under **→ Sales Rep
+date to send the reminder. **Skip orders that became due more than N days ago** leaves out products
+the customer stopped buying long ago (30 days by default, 0 = no limit). The weekly rep digest is a separate toggle under **→ Sales Rep
 Signature & Digest**.

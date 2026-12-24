@@ -13,7 +13,8 @@ anulowane — po prostu czeka.
 1. Ustawiasz każdemu klientowi B2B (na jego karcie klienta) limit wydatków i adres e-mail osoby,
    która ma zatwierdzać jego zamówienia.
 2. Gdy klient złoży zamówienie powyżej tego limitu, zamówienie dostaje status "czeka na
-   akceptację" i **nie jest anulowane, nie traci rezerwacji towaru**.
+   akceptację" i **nie jest anulowane, nie traci rezerwacji towaru**. Klient widzi je w "My Orders"
+   ze statusem "Pending Approval".
 3. Osoba zatwierdzająca dostaje e-mail z dwoma przyciskami: zatwierdź / odrzuć. Kliknięcie linku
    działa od razu, **bez logowania się do panelu** — wystarczy jeden klik z telefonu.
 4. Jeśli nikt nie zareaguje w skonfigurowanym czasie, system wysyła przypomnienie. Po kilku
@@ -65,7 +66,8 @@ waits.
 1. You set a spend limit and an approving admin's email address on each B2B customer's own
    customer record.
 2. When that customer places an order above the limit, the order is marked "pending approval" and
-   **is not canceled, its stock reservation is untouched**.
+   **is not canceled, its stock reservation is untouched**. The customer sees it in "My Orders" with
+   the status "Pending Approval".
 3. The approver gets an email with two buttons: approve / reject. Clicking the link works
    immediately, **no login required** — one tap from a phone is enough.
 4. If nobody responds within the configured window, the system sends a reminder. After enough

@@ -49,6 +49,9 @@ palety po lewej i łączysz liniami. Zasada jest prosta: **każdy wyzwalacz musi
 jakiejś akcji** — jeśli zostawisz coś niepodłączone, kanwa podświetli to na czerwono i nie pozwoli
 zapisać, dopóki nie poprawisz.
 
+Schemat zapisuje każdy przycisk zapisu na stronie: **Save Campaign**, **Save & Continue Edit** i
+**Apply flow to form & Save**.
+
 ![Kanwa Flow — kampania "Gift for big orders": wyzwalacz "Order Placed", dwa warunki i akcja "Send Email"](images/flow-canvas.png)
 
 Wyzwalacz, warunek albo akcję wybierasz z menu podzielonego na grupy, z wyszukiwarką:
@@ -92,6 +95,25 @@ o której godzinie dany klient najczęściej otwiera/klika w Twoje maile (na pod
 historii) i czeka z wysyłką do tej pory, zamiast wysyłać od razu. Potrzeba minimum kilku
 zarejestrowanych otwarć/kliknięć tego klienta, żeby to zadziałało — jeśli danych jest za mało,
 e-mail po prostu idzie od razu, tak jak dotychczas.
+
+## Zamówienia bez konta (goście)
+
+Kampanie, które ruszają po złożeniu, wysłaniu, anulowaniu albo zwrocie zamówienia, mogą działać też
+dla gości. Domyślnie jest to wyłączone. Włączysz to w **Sklepy → Konfiguracja → Ordo Automation →
+Orders Placed Without an Account**.
+
+![Ustawienie kampanii dla zamówień gości](images/guest-campaigns-config.png)
+
+- Włączenie obejmuje też kampanie, które już masz. Przejrzyj je najpierw.
+- E-mail marketingowy dostaje tylko gość zapisany do newslettera. Informacje o zamówieniu dostaje
+  każdy, kto się nie wypisał.
+- W każdym e-mailu jest link do wypisania się.
+- Akcje, które wymagają konta, na przykład tagi i punkty, nic dla gościa nie robią.
+
+Warunek **Order of a guest or a customer** ogranicza kampanię do jednej z tych grup. Przykład:
+zaproś do założenia konta tylko tych, którzy kupili bez niego.
+
+![Kampania tylko dla zamówień bez konta](images/flow-guest-condition.png)
 
 ## Kalendarze
 
@@ -152,6 +174,9 @@ the palette on the left and connect with lines. The rule is simple: **every trig
 the way to an action** — if you leave something disconnected, the canvas highlights it in red and
 won't let you save until you fix it.
 
+Every save button on the page saves the canvas: **Save Campaign**, **Save & Continue Edit** and
+**Apply flow to form & Save**.
+
 ![Flow canvas — the "Gift for big orders" campaign: an "Order Placed" trigger, two conditions and a "Send Email" action](images/flow-canvas.png)
 
 You pick a trigger, condition or action from a grouped menu with a search box:
@@ -195,6 +220,25 @@ hour this specific customer usually opens/clicks your emails (from their own his
 to send until that hour, instead of sending right away. It needs a handful of that customer's own
 past opens/clicks to work — if there isn't enough data yet, the email just goes out immediately,
 same as before.
+
+## Orders without an account (guests)
+
+Campaigns that start when an order is placed, shipped, canceled or refunded can also run for guests.
+This is off by default. Turn it on in **Stores → Configuration → Ordo Automation → Orders Placed
+Without an Account**.
+
+![The setting for campaigns on guest orders](images/guest-campaigns-config.png)
+
+- It also applies to the campaigns you already have. Look through them first.
+- Marketing email goes only to guests subscribed to the newsletter. Order updates go to everyone who
+  has not unsubscribed.
+- Every email has an unsubscribe link.
+- Actions that need an account, such as tags and points, do nothing for a guest.
+
+The condition **Order of a guest or a customer** limits a campaign to one of the two. Example: invite
+only the people who bought without an account to create one.
+
+![A campaign only for orders without an account](images/flow-guest-condition.png)
 
 ## Calendars
 
