@@ -44,6 +44,8 @@ przydziału (atrybut klienta, operator, wartość — ta sama logika co w reguł
 To przypisanie jest jednorazowe: jeśli klient już ma przypisanego handlowca (automatycznie
 wcześniej, albo ręcznie przez admina), kolejne kwalifikujące zdarzenie nigdy go nie nadpisze.
 
+![Reguła przydziału z dwojgiem handlowców](images/lead-routing-edit.png)
+
 ---
 
 # English
@@ -89,3 +91,5 @@ automatically assign them to a sales rep, round-robin, from the pool defined in 
 (customer attribute, operator, value — the same logic as the scoring rules above). This
 assignment is one-time: if a customer already has an assigned rep (either from an earlier
 automatic assignment or a manual admin edit), a later qualifying event never overwrites it.
+
+![Lead routing rule with two sales reps](images/lead-routing-edit.png)

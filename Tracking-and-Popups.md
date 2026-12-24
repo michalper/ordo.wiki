@@ -29,6 +29,19 @@ To nie jest osobny system popupów — to trzy dodatkowe akcje dostępne w kreat
 Każda z tych akcji ma własny limit częstotliwości, żeby nie zasypać tego samego klienta kilkoma
 popupami naraz.
 
+![Popup w sklepie](images/popup.png)
+
+![Trwałe powiadomienie w sklepie](images/notification.png)
+
+![Ankieta NPS w sklepie](images/survey.png)
+
+## Alerty o cenie i dostępności
+
+Klient może poprosić o wiadomość, gdy produkt stanieje albo wróci do sprzedaży. Wszystkie takie prośby,
+także od gości, są na ekranie **Price Watch Subscriptions**. Usunięcie wiersza anuluje alert.
+
+![Lista alertów o cenie i dostępności](images/price-watch.png)
+
 ## Zgoda na cookies
 
 Śledzenie może poczekać, aż odwiedzający zaakceptuje cookies. Do tego czasu Ordo nie ustawia
@@ -83,6 +96,19 @@ This isn't a separate popup system — it's three extra actions available in the
 
 Each of these has its own frequency cap, so the same customer isn't flooded with several popups at
 once.
+
+![A popup in the store](images/popup.png)
+
+![A persistent notification in the store](images/notification.png)
+
+![An NPS survey in the store](images/survey.png)
+
+## Price and stock alerts
+
+A customer can ask for a message when a product gets cheaper or is back in stock. All these requests, also
+from guests, are on the **Price Watch Subscriptions** screen. Deleting a row cancels the alert.
+
+![Price and stock alerts](images/price-watch.png)
 
 ## Cookie consent
 

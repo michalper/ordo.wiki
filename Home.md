@@ -24,6 +24,8 @@ spodziewać — bez żadnego żargonu programistycznego.
 - [Cykle ponownych zakupów](Reorder-Cycles) — przypomnienia "czas zamówić znowu".
 - [Customer 360](Customer-360) — wszystko o jednym kliencie na jednym ekranie.
 - [Program poleceń](Referral-Program) — kod polecający i nagrody za polecenia.
+- [Raporty](Reports) — przychód, lejek zakupowy, powroty klientów, punkty.
+- [Wiadomości](Messages) — co wyszło, co odpisali klienci i wysyłka testowa.
 - [E-maile: zgody, dostarczanie i statystyki](Email-Delivery) — kto je dostaje i czy trafiają do
   skrzynki.
 - [Historia wersji szablonów e-mail](Email-Template-Versioning) — cofnij zepsutą edycję szablonu.
@@ -39,6 +41,10 @@ przeznaczona dla programistów, nie dla marketingu.
 Prawie każda funkcja ma własny przełącznik w **Sklepy → Konfiguracja → Ordo Automation** — jest
 domyślnie wyłączona, dopóki jej nie włączysz. Jeśli coś "nie działa", pierwsze co sprawdź to
 właśnie ten przełącznik.
+
+Ekran **Setup Guide** prowadzi przez trzy kroki do pierwszej kampanii i pokazuje, które są już zrobione.
+
+![Setup Guide](images/setup-guide.png)
 
 ---
 
@@ -66,6 +72,8 @@ developer jargon.
 - [Reorder Cycles](Reorder-Cycles) — "time to reorder" reminders.
 - [Customer 360](Customer-360) — everything about one customer on one screen.
 - [Referral Program](Referral-Program) — referral codes and reward triggers.
+- [Reports](Reports) — revenue, purchase funnel, returning customers, points.
+- [Messages](Messages) — what was sent, what customers replied, and test sends.
 - [Emails: consent, delivery and statistics](Email-Delivery) — who gets them and whether they reach
   the inbox.
 - [Email Template Versioning](Email-Template-Versioning) — undo a broken template edit.
@@ -81,3 +89,7 @@ developers, not marketing.
 Almost every feature has its own on/off switch under **Stores → Configuration → Ordo
 Automation** — it's off by default until you turn it on. If something "isn't working," check that
 switch first.
+
+The **Setup Guide** screen takes you through three steps to your first campaign and shows which are done.
+
+![Setup Guide](images/setup-guide.png)

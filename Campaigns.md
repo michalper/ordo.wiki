@@ -72,6 +72,8 @@ z ostatniego liczenia segmentu, zamiast sprawdzać wszystkie jego warunki od now
 spełnione" (AND) albo "wystarczy jeden" (OR) — a nawet zagnieżdżać grupy jedno w drugim (np. "ma
 tag VIP ORAZ (wynik ≥ 999 LUB wydał ≥ 1000 zł)").
 
+![Menu wyboru warunku w kampanii](images/flow-condition-menu.png)
+
 ### Akcje, które może wykonać kampania
 
 Dodaj tag, wyślij e-mail (opcjonalnie o najlepszej porze dla danego klienta — patrz niżej),
@@ -80,6 +82,8 @@ produktowe, wstaw dynamiczną treść do maila, wygeneruj treść lokalnym model
 żadne dane klienta nie wychodzą poza Twój sklep), wyślij SMS, wyślij trwałe powiadomienie na
 stronie, wyślij ankietę NPS, wyślij WhatsApp, wyślij powiadomienie push, podziel ruch na dwa
 warianty (test A/B), albo wywołaj zewnętrzny system przez webhook.
+
+![Menu wyboru akcji](images/flow-action-menu.png)
 
 ### Wysyłka o najlepszej porze dla klienta
 
@@ -94,6 +98,8 @@ e-mail po prostu idzie od razu, tak jak dotychczas.
 Dwa osobne widoki: **Oś czasu akcji kampanii** pokazuje względne opóźnienia (np. "60 minut po
 triggerze"), a **Zaplanowany kalendarz kampanii** to prawdziwa siatka miesięczna dla kampanii
 uruchamianych o konkretnej dacie/cyklicznie.
+
+![Oś czasu akcji kampanii](images/campaign-timeline.png)
 
 ---
 
@@ -169,6 +175,8 @@ instead of checking all of its conditions again. Conditions can be combined: "al
 enough" (OR) — and you can even nest groups inside each other (e.g. "has tag VIP AND (score ≥ 999
 OR spent ≥ $1000)").
 
+![The condition menu in a campaign](images/flow-condition-menu.png)
+
 ### Actions a campaign can take
 
 Add a tag, send an email (optionally at the best time for that specific customer — see below),
@@ -177,6 +185,8 @@ insert dynamic content into an email, generate content with a local AI model (Ol
 customer data ever leaves your store), send an SMS, send a persistent on-site notification, send
 an NPS survey, send a WhatsApp message, send a push notification, split traffic into two variants
 (A/B test), or call an external system via a webhook.
+
+![The action menu](images/flow-action-menu.png)
 
 ### Sending at the customer's best time
 
@@ -191,3 +201,5 @@ same as before.
 Two separate views: the **Campaign Action Timeline** shows relative delays (e.g. "60 minutes after
 the trigger"), and the **Scheduled Campaign Calendar** is a real month-grid for campaigns that run
 on a specific date or recurring schedule.
+
+![Campaign Action Timeline](images/campaign-timeline.png)

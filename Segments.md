@@ -29,7 +29,15 @@ Warunek dodajesz z menu:
 
 Segment liczy się po zapisaniu, potem mniej więcej raz na godzinę. "Count customers" liczy go od razu,
 również dla zmian, których jeszcze nie zapisano. Liczenie działa w tle, więc możesz w tym czasie
-pracować dalej. "Show customers" otwiera listę klientów z tego segmentu.
+pracować dalej. Liczba i data liczenia są na górze strony.
+
+![Liczba klientów w segmencie i przycisk liczenia](images/segment-count.png)
+
+"Show customers" otwiera listę klientów z tego segmentu w zwykłej siatce klientów Magento. Możesz ją
+dalej filtrować, wyeksportować albo użyć na niej akcji Magento. Tę samą listę otworzysz też filtrem
+"Ordo Segment" w **Klienci → Wszyscy klienci**.
+
+![Lista klientów z segmentu "Best customers"](images/segment-customers.png)
 
 ## Akcje zbiorcze
 
@@ -45,6 +53,16 @@ wykonaniem zobaczysz, ilu klientów to dotyczy, i musisz to potwierdzić.
 Osobne narzędzie, w którym wybierasz dwa segmenty i sprawdzasz, ilu klientów należy jednocześnie
 do obu — przydatne, żeby nie wysyłać tej samej promocji dwa razy do tych samych osób z różnych
 kampanii.
+
+![Porównanie dwóch segmentów](images/segment-overlap.png)
+
+## Segment w reklamach
+
+Na ekranie **Ad Audiences** wybierasz segment i platformę (Google Ads lub Meta). Ordo wysyła tam klientów
+segmentu i regularnie odświeża listę, więc możesz kierować do nich reklamy albo ich z reklam wykluczyć.
+Siatka pokazuje, kiedy lista była ostatnio wysłana i czy się udało.
+
+![Grupy odbiorców reklam](images/ad-audiences.png)
 
 ---
 
@@ -78,7 +96,15 @@ You add a condition from a menu:
 
 A segment is counted after you save it, then about once an hour. "Count customers" counts it right away,
 also for changes you haven't saved yet. Counting runs in the background, so you can keep working.
-"Show customers" opens the list of customers in the segment.
+The number and the time of the count are at the top of the page.
+
+![Number of customers in a segment and the button that counts them](images/segment-count.png)
+
+"Show customers" opens the customers of the segment in Magento's usual customer grid. You can filter it
+further, export it or use Magento's actions on it. The "Ordo Segment" filter in **Customers → All
+Customers** opens the same list.
+
+![Customers of the "Best customers" segment](images/segment-customers.png)
 
 ## Bulk actions
 
@@ -92,3 +118,13 @@ Before it runs, you see how many customers it affects and confirm it.
 
 A separate tool where you pick two segments and see how many customers belong to both at once —
 useful for avoiding sending the same promotion twice to the same people from different campaigns.
+
+![Two segments compared](images/segment-overlap.png)
+
+## A segment in your ads
+
+On the **Ad Audiences** screen you choose a segment and a platform (Google Ads or Meta). Ordo sends the
+customers of the segment there and keeps the list up to date, so you can show them ads or leave them out.
+The grid shows when the list was last sent and whether it worked.
+
+![Ad audiences](images/ad-audiences.png)

@@ -10,8 +10,13 @@ odpalany jest wyzwalacz kampanii `referral_converted` **na koncie polecającego*
 stanie (kupon, punkty lojalnościowe, e-mail z podziękowaniem) ustawiasz tak samo, jak przy każdym
 innym wyzwalaczu, w budowniczym kampanii.
 
-**Uwaga:** ta funkcja nie ma własnego ekranu w panelu admina — kod polecający i link do
-udostępnienia dostarcza się klientowi przez motyw sklepu (widok "Moje konto"), przez lekkie
+W panelu admina ekran **Referrals** pokazuje, kto kogo polecił i czy polecona osoba już coś kupiła.
+"Possible Duplicate Signup" oznacza, że z tego samego adresu IP zapisał się już ktoś polecony przez tego
+samego klienta. Warto to sprawdzić, Ordo niczego nie blokuje.
+
+![Lista poleceń](images/referrals-grid.png)
+
+**Uwaga:** kod polecający i link do udostępnienia dostarcza się klientowi przez motyw sklepu (widok "Moje konto"), przez lekkie
 zapytanie AJAX do wbudowanego endpointu. Poniżej opisano dokładnie co ten endpoint zwraca, żeby
 łatwo można było to wpiąć w dowolny motyw.
 
@@ -49,7 +54,13 @@ clicking a link carrying that code, and then places their first order, a `referr
 campaign trigger fires **on the referrer's account** — what happens next (a coupon, loyalty
 points, a thank-you email) is set up exactly like any other trigger, in the campaign builder.
 
-**Note:** this feature has no admin screen of its own — the referral code and share link are
+In the admin, the **Referrals** screen shows who recommended whom and whether that person has bought
+anything yet. "Possible Duplicate Signup" means that somebody recommended by the same customer signed up
+from the same IP address. Check it; Ordo doesn't block anything.
+
+![Referrals](images/referrals-grid.png)
+
+**Note:** the referral code and share link are
 handed to the customer through the store's theme (typically the "My Account" view), via a small
 AJAX call to a built-in endpoint. Below is exactly what that endpoint returns, so it can be
 wired into any theme.

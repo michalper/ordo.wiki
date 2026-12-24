@@ -11,6 +11,8 @@
 - [Reorder Cycles](Reorder-Cycles)
 - [Customer 360](Customer-360)
 - [Referral Program](Referral-Program)
+- [Reports](Reports)
+- [Messages](Messages)
 - [Emails: Consent & Delivery](Email-Delivery)
 - [Email Template Versioning](Email-Template-Versioning)
 - [AI-Agent Commerce Readiness](AI-Agent-Commerce-Readiness)
