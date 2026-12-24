@@ -29,12 +29,24 @@ To nie jest osobny system popupów — to trzy dodatkowe akcje dostępne w kreat
 Każda z tych akcji ma własny limit częstotliwości, żeby nie zasypać tego samego klienta kilkoma
 popupami naraz.
 
+## Zgoda na cookies
+
+Śledzenie może poczekać, aż odwiedzający zaakceptuje cookies. Do tego czasu Ordo nie ustawia
+swojego cookie, nic nie zapisuje i nie pokazuje popupów. Po zgodzie rusza od razu, bez
+przeładowania strony. Domyślnie jest to wyłączone.
+
+- **Komunikat Magento** — włącz też **Cookie Restriction Mode** w Sklepy → Konfiguracja → Web →
+  Default Cookie Settings.
+- **Inne narzędzie do cookies** — podaj nazwę cookie, w którym zapisuje odpowiedź, i tekst, który
+  oznacza zgodę, np. `marketing:true`. Bez nazwy cookie nic nie jest śledzone.
+
 ## Konfiguracja
 
 ![Konfiguracja śledzenia on-site](images/tracking-config.png)
 
-**Sklepy → Konfiguracja → Ordo Automation → On-Site Behavior Tracking**:
+**Sklepy → Konfiguracja → Ordo Automation → Tracking & AI Content → On-Site Behavior Tracking**:
 - **Włączone** — główny przełącznik śledzenia; bez niego nic się nie zbiera.
+- **Zgoda na cookies** — czy czekać na zgodę odwiedzającego, patrz wyżej.
 - **Próg wyświetleń** — ile razy trzeba obejrzeć ten sam produkt, żeby dostać tag.
 - **Próg kliknięć** — analogicznie dla kliknięć.
 - **Retencja danych** — po ilu dniach usuwać surowe zdarzenia (same tagi, już wyliczone, zostają
@@ -72,12 +84,24 @@ This isn't a separate popup system — it's three extra actions available in the
 Each of these has its own frequency cap, so the same customer isn't flooded with several popups at
 once.
 
+## Cookie consent
+
+Tracking can wait until the visitor accepts cookies. Until then Ordo sets no cookie of its own,
+records nothing and shows no popups. After the visitor agrees it starts at once, without a page
+reload. This is off by default.
+
+- **Magento's notice** — also turn on **Cookie Restriction Mode** in Stores → Configuration → Web →
+  Default Cookie Settings.
+- **Another cookie tool** — enter the name of the cookie where it saves the answer, and the text
+  that means yes, e.g. `marketing:true`. Without a cookie name nothing is tracked.
+
 ## Configuration
 
 ![On-site tracking configuration](images/tracking-config.png)
 
-**Stores → Configuration → Ordo Automation → On-Site Behavior Tracking**:
+**Stores → Configuration → Ordo Automation → Tracking & AI Content → On-Site Behavior Tracking**:
 - **Enabled** — the master tracking switch; nothing is collected without it.
+- **Cookie consent** — whether to wait for the visitor's consent, see above.
 - **View threshold** — how many views of the same product earn a tag.
 - **Click threshold** — same idea, for clicks.
 - **Data retention** — after how many days raw events are deleted (the tags already derived from

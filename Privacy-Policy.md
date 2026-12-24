@@ -66,6 +66,11 @@ ustawieniami komunikacji z klientem samego Magento — sprzedawcy działający w
 (np. RODO dla marketingowych SMS/WhatsApp) są odpowiedzialni za skonfigurowanie i zebranie takiej
 zgody przez własny interfejs sklepu, przed poleganiem na Ordo w zakresie wysyłek tymi kanałami.
 
+Zapis do newslettera Magento jest zapisywany jako zgoda na promocyjne e-maile, a wypisanie się ją
+cofa. Sprzedawca może to wyłączyć w ustawieniach e-mail. Śledzenie zachowań na stronie może czekać
+na zgodę na cookies, a własne liczenie otwarć i kliknięć w e-mailach działa tylko po włączeniu.
+Oba ustawienia są domyślnie wyłączone.
+
 ## Prawa osób, których dane dotyczą (eksport i usunięcie)
 
 Ordo zawiera wbudowane narzędzia administracyjne do obsługi żądań dostępu i usunięcia danych,
@@ -165,6 +170,11 @@ record defaults to consented for transactional/marketing use, consistent with Ma
 default customer communication settings — merchants operating under opt-in regimes (e.g. GDPR
 for marketing SMS/WhatsApp) are responsible for configuring and collecting that consent through
 their own storefront UI before relying on Ordo to send through those channels.
+
+Joining Magento's newsletter is recorded as consent to promotional emails, and leaving it withdraws
+that consent. The merchant can turn this off in the Email settings. On-site tracking can wait for
+cookie consent, and the store's own counting of email opens and clicks works only when switched on.
+Both settings are off by default.
 
 ## Data subject rights (export & erasure)
 

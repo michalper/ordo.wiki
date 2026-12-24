@@ -24,6 +24,8 @@ spodziewać — bez żadnego żargonu programistycznego.
 - [Cykle ponownych zakupów](Reorder-Cycles) — przypomnienia "czas zamówić znowu".
 - [Customer 360](Customer-360) — wszystko o jednym kliencie na jednym ekranie.
 - [Program poleceń](Referral-Program) — kod polecający i nagrody za polecenia.
+- [E-maile: zgody, dostarczanie i statystyki](Email-Delivery) — kto je dostaje i czy trafiają do
+  skrzynki.
 - [Historia wersji szablonów e-mail](Email-Template-Versioning) — cofnij zepsutą edycję szablonu.
 - [Gotowość na agentów AI (GEO)](AI-Agent-Commerce-Readiness) — feed, manifest i wycena dla
   botów zakupowych.
@@ -64,6 +66,8 @@ developer jargon.
 - [Reorder Cycles](Reorder-Cycles) — "time to reorder" reminders.
 - [Customer 360](Customer-360) — everything about one customer on one screen.
 - [Referral Program](Referral-Program) — referral codes and reward triggers.
+- [Emails: consent, delivery and statistics](Email-Delivery) — who gets them and whether they reach
+  the inbox.
 - [Email Template Versioning](Email-Template-Versioning) — undo a broken template edit.
 - [AI-Agent Commerce Readiness](AI-Agent-Commerce-Readiness) — feed, manifest, and pricing for
   AI shopping agents.

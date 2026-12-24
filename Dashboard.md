@@ -29,7 +29,8 @@ technicznej:
   (opcjonalnie zwężona do jednej kampanii pozyskującej) i lejek zakupowy/drop-off.
 - **Kanały i treść** — bloki treści do maili, szablony WhatsApp, szkice szablonów e-mail
   (bezpieczna edycja przed opublikowaniem), synchronizacja segmentu jako grupy remarketingowej
-  Google Ads/Meta, oraz testowa wysyłka przed uruchomieniem kampanii na żywo.
+  Google Ads/Meta, kondycja nadawcy e-maili (patrz [E-maile](Email-Delivery)), oraz testowa
+  wysyłka przed uruchomieniem kampanii na żywo.
 - **Zgodność i ustawienia** — RODO/zgody klientów, ogólna konfiguracja.
 - **Diagnostyka** — widoki tylko do podglądu, przydatne gdy coś nie działa jak powinno: log
   wysłanych wiadomości, odebrane odpowiedzi SMS/WhatsApp i opt-outy, kolejka akceptacji zamówień,
@@ -69,7 +70,7 @@ Grouped the way you'd actually think about your work as a marketer, not by techn
   (optionally narrowed to one acquisition campaign), and the purchase funnel/drop-off report.
 - **Channels & Content** — email content blocks, WhatsApp templates, email template drafts (edit
   safely, then publish when ready), syncing a segment as a Google Ads/Meta remarketing audience,
-  and a test-send tool before you go live with a campaign.
+  sender health (see [Emails](Email-Delivery)), and a test-send tool before you go live with a campaign.
 - **Compliance & Settings** — customer GDPR/consent, general configuration.
 - **Diagnostics** — read-only views useful when something isn't behaving as expected: every
   message sent, inbound SMS/WhatsApp replies and opt-outs, the order-approval queue, a history of
