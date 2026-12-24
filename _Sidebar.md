@@ -8,6 +8,8 @@
 - [Free Gifts](Free-Gifts)
 - [Order Approval](Order-Approval)
 - [Tracking & Popups](Tracking-and-Popups)
+- [Abandoned Carts](Abandoned-Carts)
+- [Coupon Reminders](Coupon-Reminders)
 - [Reorder Cycles](Reorder-Cycles)
 - [Customer 360](Customer-360)
 - [Referral Program](Referral-Program)

@@ -21,6 +21,8 @@ spodziewać — bez żadnego żargonu programistycznego.
 - [Gratisy](Free-Gifts) — automatyczne prezenty po przekroczeniu progu koszyka.
 - [Akceptacja zamówień](Order-Approval) — kontrola dużych zamówień B2B.
 - [Śledzenie i popupy](Tracking-and-Popups) — co klient ogląda i jak to wykorzystać.
+- [Porzucone koszyki](Abandoned-Carts) — przypomnienie e-mailem, a potem SMS-em.
+- [Przypomnienia o kuponach](Coupon-Reminders) — zanim kupon wygaśnie.
 - [Cykle ponownych zakupów](Reorder-Cycles) — przypomnienia "czas zamówić znowu".
 - [Customer 360](Customer-360) — wszystko o jednym kliencie na jednym ekranie.
 - [Program poleceń](Referral-Program) — kod polecający i nagrody za polecenia.
@@ -69,6 +71,8 @@ developer jargon.
 - [Free Gifts](Free-Gifts) — automatic gifts once a cart crosses a spending threshold.
 - [Order Approval](Order-Approval) — control over large B2B orders.
 - [Tracking & Popups](Tracking-and-Popups) — what customers browse, and how to use it.
+- [Abandoned Carts](Abandoned-Carts) — a reminder by email, then by SMS.
+- [Coupon Reminders](Coupon-Reminders) — before a coupon runs out.
 - [Reorder Cycles](Reorder-Cycles) — "time to reorder" reminders.
 - [Customer 360](Customer-360) — everything about one customer on one screen.
 - [Referral Program](Referral-Program) — referral codes and reward triggers.
